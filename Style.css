@@ -1,0 +1,116 @@
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f8f9fa;
+}
+
+.navbar{
+    box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+}
+
+.carousel img{
+    height: 500px;
+    object-fit: cover;
+}
+
+.hero-text{
+    padding: 40px;
+    text-align: center;
+}
+
+.hero-text h2{
+    color: #0d6efd;
+}
+
+.info-section{
+    padding: 50px 20px;
+}
+
+.card{
+    transition: 0.3s;
+}
+
+.card:hover{
+    transform: translateY(-5px);
+}
+
+footer{
+    background: #212529;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+.contact-grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    padding: 30px;
+}
+
+.map iframe{
+    width: 100%;
+    height: 100%;
+    min-height: 400px;
+}
+
+.person-container{
+    width: 80%;
+    margin: 40px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.2);
+}
+
+.person-container img{
+    width: 250px;
+    display: block;
+    margin: auto;
+    border-radius: 10px;
+}
+
+.person-container h2{
+    text-align: center;
+    margin-top: 20px;
+}
+.card-img-top{
+    height: 220px;
+    width: 100%;
+    object-fit: contain;
+    object-position: top;
+    background-color: white;
+}
+.person-container{
+    max-width: 900px;
+    margin: 50px auto;
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+}
+
+.person-container h2{
+    color: #198754;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.person-container h5{
+    margin-bottom: 25px;
+}
+
+.person-container p{
+    font-size: 18px;
+    line-height: 1.8;
+    text-align: justify;
+}
+
+.person-container .btn{
+    margin-top: 20px;
+    padding: 10px 25px;
+}
+
+body{
+    background: linear-gradient(to right,#f8f9fa,#e9ecef);
+}
